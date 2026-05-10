@@ -1,4 +1,4 @@
-- Technical Lead at IBM, focused on building scalable backend systems.
+- Application Architect at Bell, focused on building scalable backend systems.
 - I design distributed systems and mentor teams to deliver high-performance applications.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-brightgreen?style=for-the-badge)](https://www.ranbirnarang.com)
